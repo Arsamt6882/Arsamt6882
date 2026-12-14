@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6D28D9&height=200&section=header&text=ARSAM&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6D28D9&height=200&section=header&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;Building+with+Django;Learning+by+Building+Projects" />
 
@@ -72,11 +72,11 @@
 <h2>🤝 Connect With Me</h2>
 
 <p>
-  <a href="https://github.com/Arsamt6882">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="gmail">
+    <img src="mr.arsam.tolou@gmail.com" />
   </a>
   <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src=https://www.linkedin.com/in/arsam-tolou/ />
   </a>
 </p>
 
