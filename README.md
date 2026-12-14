@@ -9,24 +9,37 @@
 </div>
 
 
-<!-- ABOUT ME -->
+<div align="center">
 
-<h2>👨🏻‍💻 About Me</h2>
+<h1>👋 Hi, I'm Arsam</h1>
+
+<h3>💻 Backend Developer | Python & Django</h3>
 
 <p>
-  👋 Hi, I'm Arsam, a Computer Engineering graduate.<br/>
-  💻 I'm focused on Backend Development with Python and Django.<br/>
-  🚀 I enjoy building applications and solving programming problems.<br/>
-  💡 Always learning, exploring and improving my coding skills.
+  Passionate about backend development, problem solving and building useful applications.
+  <br/>
+  Always learning and improving my skills.
 </p>
 
 ---
 
-<!-- TECH STACK -->
+<h2>👨🏻‍💻 About Me</h2>
+
+<p>
+  🎓 Computer Engineering Graduate
+  <br/>
+  🐍 Focused on Python & Django Backend Development
+  <br/>
+  🚀 Interested in building scalable web applications
+  <br/>
+  💡 Learning every day and improving my problem-solving skills
+</p>
+
+---
 
 <h2>💻 Tech Stack</h2>
 
-<h3>👨‍💻 Languages, Frameworks and Libraries</h3>
+<h3>Languages, Frameworks & Libraries</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Python-05122A?style=flat&logo=python" />
@@ -45,45 +58,30 @@
   <img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql" />
 </p>
 
-<h3>👨‍🔧 IDEs / Editors</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-05122A?style=flat&logo=visualstudiocode" />
-  <img src="https://img.shields.io/badge/PyCharm-05122A?style=flat&logo=pycharm" />
-</p>
-
-<h3>🔧 Version Control</h3>
+<h3>🛠️ Tools & IDEs</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git" />
   <img src="https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github" />
-</p>
-
-<h3>🐧 Operating Systems</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Windows-05122A?style=flat&logo=windows" />
-  <img src="https://img.shields.io/badge/Linux-05122A?style=flat&logo=linux" />
+  <img src="https://img.shields.io/badge/VS_Code-05122A?style=flat&logo=visualstudiocode" />
+  <img src="https://img.shields.io/badge/PyCharm-05122A?style=flat&logo=pycharm" />
 </p>
 
 ---
 
-<!-- CONNECT WITH ME -->
-
-<h2>🤝🏻 Connect with Me</h2>
+<h2>🤝 Connect With Me</h2>
 
 <p>
   <a href="https://github.com/Arsamt6882">
-    <img src="https://img.shields.io/badge/GitHub-Arsam-181717?style=flat&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin" />
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
----
+<br/>
 
-<p align="center">
-  <i>Build. Learn. Improve. Repeat.</i>
-</p>
+<i>Build. Learn. Improve. Repeat. 🚀</i>
+
+</div>
