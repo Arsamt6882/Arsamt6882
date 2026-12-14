@@ -8,70 +8,82 @@
 
 </div>
 
-<h2 align="center">👨‍💻 About Me</h2>
 
-<p align="center">
-  Hi! I'm <b>Arsam</b>, a Computer Engineering graduate
-  passionate about Backend Development.
-  <br/>
-  I enjoy building applications and solving programming problems.
-</p>
+<!-- ABOUT ME -->
 
-- 🐍 Focused on Python and Django
-- ⚙️ Learning Django REST Framework
-- 🗄️ Working with SQL databases
-- 🚀 Building real-world projects
-- 🤖 Interested in AI-powered applications
+<h2>👨🏻‍💻 About Me</h2>
 
----
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,react,mysql,git,github,vscode&theme=dark" />
+<p>
+  👋 Hi, I'm Arsam, a Computer Engineering graduate.<br/>
+  💻 I'm focused on Backend Development with Python and Django.<br/>
+  🚀 I enjoy building applications and solving programming problems.<br/>
+  💡 Always learning, exploring and improving my coding skills.
 </p>
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- TECH STACK -->
 
-### ✈️ Travel Planner
-A travel planning and recommendation platform.
+<h2>💻 Tech Stack</h2>
 
-### ☕ Cafe Web Application
-A web application built with Django and React.
+<h3>👨‍💻 Languages, Frameworks and Libraries</h3>
 
-### 📚 Maktabkhooneh
-An educational project developed with Django.
-
----
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arsamt6882&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arsamt6882&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Arsamt6882&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<h2 align="center">🎯 Current Focus</h2>
-
-<p align="center">
-  Improving Problem Solving Skills<br/>
-  Building Backend Applications<br/>
-  Learning Software Engineering
+<p>
+  <img src="https://img.shields.io/badge/Python-05122A?style=flat&logo=python" />
+  <img src="https://img.shields.io/badge/Django-05122A?style=flat&logo=django" />
+  <img src="https://img.shields.io/badge/DRF-05122A?style=flat&logo=django" />
+  <img src="https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5" />
+  <img src="https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3" />
+  <img src="https://img.shields.io/badge/React-05122A?style=flat&logo=react" />
 </p>
 
-<div align="center">
+<h3>🗄️ Databases</h3>
 
-### Build. Learn. Improve.
+<p>
+  <img src="https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql" />
+  <img src="https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite" />
+  <img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:312E81,100:0F172A&height=100&section=footer" width="100%" />
+<h3>👨‍🔧 IDEs / Editors</h3>
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-05122A?style=flat&logo=visualstudiocode" />
+  <img src="https://img.shields.io/badge/PyCharm-05122A?style=flat&logo=pycharm" />
+</p>
+
+<h3>🔧 Version Control</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-05122A?style=flat&logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-05122A?style=flat&logo=github" />
+</p>
+
+<h3>🐧 Operating Systems</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Windows-05122A?style=flat&logo=windows" />
+  <img src="https://img.shields.io/badge/Linux-05122A?style=flat&logo=linux" />
+</p>
+
+---
+
+<!-- CONNECT WITH ME -->
+
+<h2>🤝🏻 Connect with Me</h2>
+
+<p>
+  <a href="https://github.com/Arsamt6882">
+    <img src="https://img.shields.io/badge/GitHub-Arsam-181717?style=flat&logo=github" />
+  </a>
+
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Build. Learn. Improve. Repeat.</i>
+</p>
