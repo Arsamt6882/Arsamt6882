@@ -87,16 +87,16 @@
 
 </div>
 <i>Build. Learn. Improve. Repeat. 🚀</i>
-
 </div>
+
+
+
+
+
 
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6D28D9&height=100&section=header&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;Building+with+Django;Learning+by+Building+Projects" />
-
-
-
 </div>
