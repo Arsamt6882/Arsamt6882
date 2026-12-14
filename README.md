@@ -47,14 +47,13 @@
   <img src="https://img.shields.io/badge/DRF-05122A?style=flat&logo=django" />
   <img src="https://img.shields.io/badge/HTML5-05122A?style=flat&logo=html5" />
   <img src="https://img.shields.io/badge/CSS3-05122A?style=flat&logo=css3" />
-  <img src="https://img.shields.io/badge/React-05122A?style=flat&logo=react" />
+  
 </p>
 
 <h3>🗄️ Databases</h3>
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-05122A?style=flat&logo=mysql" />
-  <img src="https://img.shields.io/badge/SQLite-05122A?style=flat&logo=sqlite" />
   <img src="https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql" />
 </p>
 
