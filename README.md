@@ -70,16 +70,20 @@
 
 <h2>🤝 Connect With Me</h2>
 
-<p>
-  <a href="gmail">
-    <img src="mr.arsam.tolou@gmail.com" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src=https://www.linkedin.com/in/arsam-tolou/ />
-  </a>
-</p>
 
-<br/>
+<div align="center">
+
+### 🤝🏻 Connect with Me
+
+<a href="https://www.linkedin.com/in/arsam-tolou/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:mr.arsam.tolou@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
+</a>
+
+
+</div>
 
 <i>Build. Learn. Improve. Repeat. 🚀</i>
 
