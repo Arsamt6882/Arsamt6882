@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
+
+
+<h2 align="center">🛠️ My Skills</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,mysql,git,github,vscode" />
+</p>
